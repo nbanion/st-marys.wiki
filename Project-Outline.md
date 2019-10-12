@@ -10,7 +10,19 @@
 Use cookiecutter-data-science
 ```
 st-marys/
+  README.md
+  Makefile
+  setup.py
   st-marys/
+    __init__.py
     spiders/
+    data/
+    features/
+    analysis/
   data/
+    raw/
+    processed/
+  docs/
+  notebooks/
+  references/
 ```

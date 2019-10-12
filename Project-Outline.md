@@ -1,28 +1,31 @@
-- Packages
-  - scrapy
-  - pandas
-  - peewee
+## Process
+1. Scrape web pages and save in data folder.
+1. Process raw data into clean dataframes.
+1. Insert clean dataframes into a database.
 
-- Scrape web pages and save in data folder.
-- Process raw data into clean dataframes.
-- Insert clean dataframes into a database.
+## Packages
+This python project uses:
+- `scrapy` for web scraping.
+- `pandas` for data processing.
+- `peewee` for working with the database.
 
-Use cookiecutter-data-science
+## Project structure
+Inspired by [drivendata/cookiecutter-data-science](https://github.com/drivendata/cookiecutter-data-science).
 ```
 st-marys/
-  README.md
-  Makefile
-  setup.py
+  README.md     # Project description.
+  Makefile      # Run
+  setup.py      # For package setup.
   st-marys/
     __init__.py
-    spiders/
-    data/
-    features/
-    analysis/
+    spiders/    # For crawling web pages.
+    data/       # Scripts to generate raw data.
+    features/   # Scripts to create processed data.
+    analysis/   # Scripts to analyze data.
   data/
-    raw/
-    processed/
-  docs/
-  notebooks/
-  references/
+    raw/        # Unaltered data from web scraping. 
+    processed/  # Clean datasets for analysis.
+  docs/         # Sphinx project.
+  notebooks/    # Exploratory analyses.
+  references/   # Data documentation.
 ```

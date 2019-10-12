@@ -14,7 +14,7 @@ Inspired by [drivendata/cookiecutter-data-science](https://github.com/drivendata
 ```
 st-marys/
   README.md     # Project description.
-  Makefile      # Run
+  Makefile      # Coordinate different scripts in project.
   setup.py      # For package setup.
   st-marys/
     __init__.py

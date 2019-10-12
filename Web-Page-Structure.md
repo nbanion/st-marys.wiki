@@ -6,7 +6,7 @@ At the center of each page, there is a box listing slave owners. Under the slave
 
 In the HTML, these data are in nested tables. The box is a single cell in the outer table (row 2, cell 1). The owner data and tables of enslaved persons all reside in this cell, separated by line break elements.  
 
-We want to capture each individual owner, as well as the tables. We will clean up these data in data processing.
+We want to capture each individual owner, as well as the tables.
 
 The following xpath will identify the components of interest.
 

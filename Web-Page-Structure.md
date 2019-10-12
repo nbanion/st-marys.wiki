@@ -1,6 +1,6 @@
 This project scrapes data from [Volume 369](http://aomol.msa.maryland.gov/000001/000369/html/index.html) from the Archives of Maryland Online. 
 
-Pages 1-145 have the records of interest. Here is [page 1](http://aomol.msa.maryland.gov/000001/000369/html/am369--1.html) for example.
+__Pages 1 - 145__ have the records of interest. Here is [page 1](http://aomol.msa.maryland.gov/000001/000369/html/am369--1.html) for example.
 
 At the center of each page, there is a box listing slave owners. Under the slave owners' names are tables of formerly enslaved persons. The pages have different numbers of owners and enslaved persons, true to the source documents.
 

@@ -8,12 +8,10 @@ In the HTML, these data are in nested tables. The box is a single cell in the ou
 
 We want to capture each individual owner, as well as the tables. We will clean up these data in data processing.
 
-To get all of the pages, we just need to iterate the page number in the URL.
+The following xpath will identify the components of interest.
 
-http://aomol.msa.maryland.gov/000001/000369/html/am369--__1__.html
+```
+Add xpath here.
+```
 
-Although we could use the "NEXT >>" buttons to navigate from one page to the next
-
-- narrative
-- specifics
-- navigation
+To get all of the pages, we just need to iterate the page number at the end of the URL. Alternatively, we could use the "NEXT >>" buttons to navigate from one page to the next.
